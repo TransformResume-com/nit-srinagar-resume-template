@@ -2,7 +2,7 @@
 
 [Use this template on Transform Resume](https://www.transformresume.com/templates/nit-srinagar-resume-template?ref=github)
 
-![NIT Srinagar Resume Template template](https://pub-2a22aac0f1e34517967474821ddbc27c.r2.dev/uploads/templates/thumbnails/01a25b4c-ef99-707c-886e-47e678c56628/1796829814303.webp)
+![NIT Srinagar Resume Template](https://pub-2a22aac0f1e34517967474821ddbc27c.r2.dev/uploads/templates/thumbnails/01a25b4c-ef99-707c-886e-47e678c56628/1796829814303.webp)
 
 [Download the sample PDF](nit-srinagar-resume-template.pdf)
 
